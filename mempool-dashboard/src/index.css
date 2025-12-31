@@ -1,0 +1,27 @@
+:root {
+  font-family: 'Courier New', monospace;
+  line-height: 1.5;
+  font-weight: 400;
+  color-scheme: dark;
+  background-color: #0d1117; /* Fondo GitHub Dark */
+  color: #c9d1d9;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+h1 { font-size: 2.5em; line-height: 1.1; color: #58a6ff; }
+.card { padding: 2em; background: #161b22; border: 1px solid #30363d; border-radius: 8px; width: 100%; max-width: 800px; }
+.alert-box { border-left: 4px solid #d29922; background: #22272e; margin-top: 10px; padding: 10px; text-align: left; animation: fadeIn 0.3s ease-in; }
+.alert-value { color: #d29922; font-weight: bold; font-size: 1.2em; }
+.alert-gas { color: #8b949e; font-size: 0.9em; }
+.waiting { color: #484f58; font-style: italic; animation: pulse 1.5s infinite; }
+
+@keyframes pulse { 0% { opacity: 0.5; } 50% { opacity: 1; } 100% { opacity: 0.5; } }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(-10px); } to { opacity: 1; transform: translateY(0); } }
